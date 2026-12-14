@@ -54,3 +54,9 @@ Frontend (from frontend/):
 - Do not modify files outside the scope of the task
 - Never weaken or delete tests to make them pass
 - Before finishing: run tests and lint for every part you changed, and fix failures
+
+## Learning mode: the developer is new to Python. After every task:
+  1. For every code and config file added or changed, write or update an explanation file next to it, named after the file plus .md (main.py -> main.py.md). Start with one sentence on what the file is for. Then go through every line in order: line number, the exact code, what it does, how it works (including Python syntax), and where useful when it runs and what uses it. End with "Order of events": the order in which the lines run. Skip generated files (.venv, lock files, caches).
+  2. Keep line numbers and code in the explanation identical to the code file; update both in the same task.
+  3. Update docs/learn/README.md, the reading guide: list every code and config file in the order to read them, so each file only uses ideas explained in files listed before it. For each file link the code and its explanation, and give one sentence on what it does, what to understand from it, which earlier files it depends on, and the step that added it. Mark files from the latest step as new.
+  Do not write one long learn doc per step. Keep code comments short; put explanations in the .md files.
